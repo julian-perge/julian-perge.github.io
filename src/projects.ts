@@ -65,4 +65,32 @@ export const projects: Project[] = [
     game: "Godot",
     description: "A fan remake of an Armor Games game.",
   },
+  {
+    name: "minecraft-mcp-server",
+    url: "https://github.com/julian-perge/minecraft-mcp-server",
+    game: "Minecraft",
+    description:
+      "An MCP server that lets an AI agent drive a Mineflayer bot on a Java server through 26 tools, and check what it built against the world instead of its own report.",
+  },
+  {
+    name: "Godot MCP",
+    url: "https://github.com/julian-perge/godot-mcp",
+    game: "Godot",
+    description:
+      "An MCP server that lets an AI agent run a Godot game, take screenshots, send input and run GUT tests through 20 tools.",
+  },
+  {
+    name: "Minecraft Structure Lab",
+    url: "https://github.com/julian-perge/MinecraftStructureInjector",
+    game: "Minecraft",
+    description:
+      "A NeoForge mod and MCP server that let an AI agent generate a structure, place it in the game, review screenshots of it and export a datapack.",
+  },
+  {
+    name: "Old School RuneScape Wiki API",
+    url: "https://github.com/julian-perge/osrs-wiki-api",
+    game: "Old School RuneScape",
+    description:
+      "An SDK and MCP server for searching and reading the Old School RuneScape Wiki, where I fixed redirects, error handling, search totals and startup failures.",
+  },
 ];
