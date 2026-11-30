@@ -77,7 +77,7 @@ export const projects: Project[] = [
     url: "https://github.com/julian-perge/godot-mcp",
     game: "Godot",
     description:
-      "An MCP server that lets an AI agent run a Godot game, take screenshots, send input and run GUT tests through 20 tools.",
+      "An MCP server that lets an AI agent run a Godot game, take screenshots, send input and run GUT tests through 22 tools.",
   },
   {
     name: "Minecraft Structure Lab",
