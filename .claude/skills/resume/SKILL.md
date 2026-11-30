@@ -11,7 +11,7 @@ description: Edit Julian's resume in this repo. Use when adding or rewording res
 
 1. **Edit `resume/resume.md`.** The contact line carries a `<!--phone-->` marker where the phone number goes. Leave the marker in place and keep the number itself in the gitignored `resume/contact.local.yaml`. Lines starting with `\` are LaTeX spacing for the PDF and are dropped from the HTML page.
 2. **Write every bullet to the bullet pattern below.** Each number must come from evidence Julian gave, never from an estimate.
-3. **Render with `just resume`.** Done when it prints `Pages: 2`. At 3 pages, propose specific trims to Julian rather than shrinking the font or margins.
+3. **Render with `just resume`.** Done when it prints `Pages:` with 3 or fewer. At 4 pages, propose specific trims to Julian rather than shrinking the font or margins.
 4. **Run `just lint`.** Done when every hook passes. It rebuilds the Site and checks its links.
 5. Render the Private resume with `just resume-private` only when Julian asks for one for an application.
 
