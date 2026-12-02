@@ -80,7 +80,7 @@ async function buildHome(): Promise<void> {
     join(dist, "index.html"),
     page({
       title: "Julian Perge",
-      description: "Julian Perge, platform and DevOps engineer in Columbus, OH.",
+      description: "Julian Perge, software engineer in Columbus, OH.",
       path: "/",
       body: Bun.markdown.html(markdown, markdownOptions),
     }),
@@ -110,7 +110,7 @@ ${Bun.markdown.html(resume, markdownOptions)}</article>`;
     join(dist, "resume", "index.html"),
     page({
       title: "Resume | Julian Perge",
-      description: "Resume of Julian Perge, platform and DevOps engineer.",
+      description: "Resume of Julian Perge, software engineer.",
       path: "/resume/",
       body,
     }),
