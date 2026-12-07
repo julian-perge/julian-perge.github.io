@@ -8,7 +8,7 @@ Columbus, OH<!--phone--> | <julianperge@gmail.com> | [github.com/julian-perge](h
 
 ## Summary
 
-Software engineer with 7+ years in backend, CI/CD and cloud-platform work, now focused on AI coding agents: reviewing agent-written code and transcripts, building the checks that catch unverified work, and measuring how models and tools behave. In 2026 I merged 290+ pull requests built with Claude Code across two repos, built and maintain 4 MCP servers, and graded 112 benchmark runs against reference answers. Before that I built and operated the AWS platform, shared CI/CD components and security gates at Armaments Research Company.
+Software engineer with 7+ years building backend services and the tools other engineers use, now focused on products and developer tools, especially for AI coding agents. In 2026 I built and maintain 4 MCP servers, merged 290+ pull requests built with Claude Code across two repos, and graded 112 benchmark runs against reference answers. Before that I led a 15+ service Java and Scala migration and built shared CI/CD components and security gates at Armaments Research Company, and turned a COBOL application into 9+ Spring Boot services at JPMorgan Chase. Game mods I've built or helped maintain have 960,000+ combined downloads.
 
 ## AI Agent Engineering and Evaluation
 
